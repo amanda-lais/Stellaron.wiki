@@ -1,0 +1,1 @@
+To be honest, this is basically my study notes for uni. Except I usually do this kind of thing in Obsidian.

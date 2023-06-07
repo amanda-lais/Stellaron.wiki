@@ -17,5 +17,5 @@ pt3
 * Reduced Graph (grafo reduzido)
 
 pt4
-* Eulerian Paths
-* Hamiltonian Paths
+* Eulerian Paths (percursos Eulerianos)
+* Hamiltonian Paths (percursos Hamiltonianos)
